@@ -11,3 +11,7 @@ I'm Joana Morais, a ~cat person~ back-end developer based in Brasil 🇧🇷
 * 3rd year Software Engineering student at Pontifical Catholic University of Minas Gerais<br>
 * I have bright eyes for real-world mathematical problems that we can solve with algorithms, such as Graphs and Statistics!<br>
 * I'm currently reading *Helena*, from [Machado de Assis](https://en.wikipedia.org/wiki/Machado_de_Assis) <br>
+
+<!-- u8views:start -->
+[![jalvesm profile views](https://u8views.com/api/v1/github/profiles/92741380/views/day-week-month-total-count.svg)](https://u8views.com/github/jalvesm)
+<!-- u8views:end -->
